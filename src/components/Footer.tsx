@@ -1,7 +1,7 @@
 import TextLink from "@/components/TextLink";
 
 export default function Footer() {
-  const cvVersion = new Date().toISOString().slice(0, 10);
+  const cvVersion = new Date().toISOString().slice(0, 16);
 
   return (
     <footer id="links" aria-label="Contact links" className="flex scroll-mt-28 items-center gap-6 sm:gap-8">

@@ -32,7 +32,7 @@ export default function Home() {
             <ExperienceItem
               date="Jan 2026 — Present"
               title="Full Stack Software Engineer · Insightful"
-              description="Building a React Native mobile app, a Next.js backend and an admin dashboard. Designed typed REST APIs with validation and authentication, and integrated user accounts and subscriptions."
+              description="Built a daily insights app, its backend and admin dashboard. Designed typed APIs with validation and authentication and integrated user accounts and subscriptions."
               tags={[
                 "TypeScript",
                 "Node.js",
@@ -46,14 +46,14 @@ export default function Home() {
               date="Apr 2022 — Dec 2024"
               title="Software Engineer · Zumo"
               href="https://zumo.co.uk/"
-              description="Refactored a legacy financial administration system and built its Material UI dashboard. Improved data fetching for large financial datasets with keyset pagination, and worked across Node.js and PHP APIs and services."
+              description="Owned the dashboard migration from Symfony to Next.js. Refactored backend services, built Node.js microservices, improved financial data retrieval and mentored junior engineers."
               tags={["TypeScript", "Node.js", "React", "Next.js", "PostgreSQL", "PHP"]}
             />
             <ExperienceItem
               date="Oct 2020 — Apr 2022"
               title="Full Stack Software Developer · BC Bitcoin"
               href="https://bcbitcoin.co.uk/"
-              description="Built and deployed an automated trading system that replaced manual processes and handled over £1M in annual transaction volume. Developed internal financial APIs, reporting tools and features across the company website."
+              description="Pitched, built and deployed automated trading handling over £1M annually. Developed financial APIs, FCA reporting tools and features across the company website."
               tags={["JavaScript", "REST APIs", "PHP", "MySQL",  "Python"]}
             />
           </div>

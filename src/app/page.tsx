@@ -39,7 +39,7 @@ export default function Home() {
                 "React Native",
                 "Next.js",
                 "MongoDB",
-                "Rest APIs",
+                "REST APIs",
               ]}
             />
             <ExperienceItem

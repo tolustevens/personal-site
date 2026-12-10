@@ -5,6 +5,7 @@ import Portrait from "@/components/Portrait";
 import TagGroup from "@/components/TagGroup";
 import { Text, Title } from "@/components/Typography";
 import { cssClamp } from "@/lib/css";
+import { config } from "@/lib/config";
 
 const tags = ["Node.js", "TypeScript", "React", "Next.js", "React Native"];
 
@@ -97,10 +98,10 @@ export default function Hero() {
           className="mt-3 text-center sm:text-left"
           style={reducedMotion ? undefined : { fontSize: roleSize }}
         >
-          Software Engineer
+          {config.role}
         </Text>
         <Text variant="lead" className="mx-auto mt-6 text-center sm:mx-0 sm:text-left">
-          I build thoughtful products and reliable systems.
+          {config.tagline}
         </Text>
         <TagGroup tags={tags} className="mt-4 justify-center sm:justify-start" />
       </header>

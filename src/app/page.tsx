@@ -31,7 +31,7 @@ export default function Home() {
           <div className="mt-8 space-y-12 sm:mt-10 sm:space-y-14">
             <ExperienceItem
               date="Jan 2026 — Present"
-              title="Full Stack Software Engineer · Insightful"
+              title="Software Engineer · Insightful"
               description="Built a daily insights app, its backend and admin dashboard. Designed typed APIs with validation and authentication and integrated user accounts and subscriptions."
               tags={[
                 "TypeScript",
@@ -51,9 +51,9 @@ export default function Home() {
             />
             <ExperienceItem
               date="Oct 2020 — Apr 2022"
-              title="Full Stack Software Developer · BC Bitcoin"
+              title="Software Developer · BC Bitcoin"
               href="https://bcbitcoin.co.uk/"
-              description="Pitched, built and deployed automated trading handling over £1M annually. Developed financial APIs, FCA reporting tools and features across the company website."
+              description="Pitched, built and deployed automated trading handling over £1M annually. Maintained the website and developed financial APIs, FCA reporting tools and features across the company website."
               tags={["JavaScript", "REST APIs", "PHP", "MySQL",  "Python"]}
             />
           </div>

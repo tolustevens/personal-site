@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import type { ReactNode } from "react";
 import Body from "@/components/Body";
 import "./tailwind.css";
+import { config } from "@/lib/config";
 
 const manrope = localFont({
   src: [
@@ -14,8 +15,8 @@ const manrope = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Tolu Stevens | Software Engineer",
-  description: "I build thoughtful products and reliable systems.",
+  title: `${config.fullName} | ${config.role}`,
+  description: config.tagline,
 };
 
 export const viewport: Viewport = { colorScheme: "dark" };

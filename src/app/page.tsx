@@ -32,6 +32,7 @@ export default function Home() {
             <ExperienceItem
               date="Jan 2026 — Present"
               title="Software Engineer · Insightful"
+              href="https://beinsightful.co/"
               description="Built a daily insights app, its backend and admin dashboard. Designed typed APIs with validation and authentication and integrated user accounts and subscriptions."
               tags={[
                 "TypeScript",

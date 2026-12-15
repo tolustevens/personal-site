@@ -47,7 +47,7 @@ export default function Home() {
               date="Apr 2022 — Dec 2024"
               title="Software Engineer · Zumo"
               href="https://zumo.co.uk/"
-              description="Owned the dashboard migration from Symfony to Next.js. Refactored backend services, built Node.js microservices, improved financial data retrieval and mentored junior engineers."
+              description="Owned the dashboard migration from Symfony to Next.js. Refactored backend services, built Node.js microservices and improved financial data retrieval."
               tags={["TypeScript", "Node.js", "React", "Next.js", "PostgreSQL", "PHP"]}
             />
             <ExperienceItem
